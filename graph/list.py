@@ -1,3 +1,5 @@
+from tree import heap
+
 
 def add_node(val, edges):
 	pass
@@ -38,20 +40,6 @@ def bfs(graph, start, target):
 		current_row = next_row
 
 		return result
-
-
-def dijkstras(graph, start, end):
-
-	pass
-
-
-def get_permutations
-
-
-
-
-def print_graph(graph):
-	pass
 
 
 nodes = [
