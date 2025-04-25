@@ -8,11 +8,46 @@ def pre_order_dfs(graph, target):
 
 
 def bfs(graph, start, target):
+
+	result = []
+
+	seen = set()
+	
+	current_row = [start]
+
+	while current_row:
+
+		next_row = []
+
+		while current_row:
+
+			node = current_row.pop(0)
+
+			if node in seen:
+
+				continue
+
+			result.append(node)
+
+			seen.add(node)
+
+			for neighbor in graph[node]:
+
+				next_row.append(neighbor)
+
+		current_row = next_row
+
+		return result
+
+
+def dijkstras(graph, start, end):
+
 	pass
 
 
-def bidirectional_bfs(graph, start, end):
-	pass
+def get_permutations
+
+
 
 
 def print_graph(graph):
