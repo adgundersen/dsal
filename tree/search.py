@@ -93,8 +93,5 @@ def bfs(root):
 
 		current_row = next_row
 
-def invert(root):
-	
-
 
 treeify([1, 2, 3, 4, 5, 6, 7, 8, 9])

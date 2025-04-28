@@ -1,4 +1,5 @@
 from tree import heap
+from draw import draw_directed_graph
 
 
 def find_path(graph, start, end):
@@ -59,3 +60,14 @@ def dijkstras(graph, start, end):
 				heap.push((new_distance, neighbor))
 
 	return distances[end]
+
+
+graph = {
+    "A": [("B", 4), ("D", 10)],
+    "B": [("C", 2)],
+    "C": [("D", 5)],
+    "D": []
+}
+
+
+draw_directed_graph(graph)
