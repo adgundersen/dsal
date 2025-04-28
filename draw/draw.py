@@ -13,13 +13,15 @@ def draw_directed_graph(graph):
 
         for neighbor, weight in edges:
 
-            print(node, neighbor)
-
             G.add_edge(node, neighbor, weight=weight)
 
-    options = load_yaml("./draw/options.yml")
+    pos = nx.spring_layout(G)
 
-    nx.draw_networkx(G, **options)
+    nx.draw_networkx(G)
+
+    edge_labels = nx.get_edge_attributes(G, "weight")
+
+    nx.draw_networkx_edge_labels(G, pos, edge_labels)
 
     __plot(G)
 

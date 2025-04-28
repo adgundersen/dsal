@@ -1,7 +1,7 @@
 ---
-font_size: 36
-node_size: 3000
+font_size: 14
+node_size: 1000
 node_color: white
 edgecolors: black
-linewidths: 5
-width: 5
+linewidths: 3
+width: 3
